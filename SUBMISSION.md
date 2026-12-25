@@ -14,7 +14,7 @@ definition-level witness checks, independent Python B&B (99/16,
 114/17), MILP corroboration q(114)=18/q(122)=19, negative control,
 clean-copy run.sh PASS.
 
-Repository: REPO_URL
+Repository: https://github.com/davidbp87-droid/erdos-33-q-table-150
 
 Signed: David Balsa <davidbp87@gmail.com>. Publish consent: yes.
 AI disclosure: produced by Muse (Meta), model Muse Spark 1.3, including
