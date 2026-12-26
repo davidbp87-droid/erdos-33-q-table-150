@@ -1,5 +1,8 @@
 # Erdős Problem #33 — exact finite square-complement table q(N) to N=150 (finite partial result)
 
+> **Correction / citation update (2026-12-26).** This is **not new**: exact values for N≤247 were already public and reviewed the same day (submission m2y7b4; this package is dg2ial). Any wording below suggesting no exact q(N) values beyond N=100, or novelty/priority for the table to 150, is withdrawn. The values here are an independent confirmation only. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 ## Problem
 Let A⊂ℕ be such that every large integer is n²+a (a∈A, n≥0). What is
 the smallest possible limsup |A∩[1,N]|/√N? Open (erdosproblems.com/33);
@@ -13,9 +16,8 @@ in the sources checked. The finite companion: q(N)=min{|D|: D⊂[0,N],
 - Site working report (27 July 2026): exact q(N) through N=100
   (q=17 for 99–100), witnesses and exhaustive lower bounds.
 - December 2026 submission ff2fvz (VERIFIED): restricted-class
-  optimality of van Doorn's constant; no finite q table beyond 100.
-- OEIS/Zenodo/DataCite-style searches on 25 Dec 2026 found no exact
-  q(N) values beyond N=100. Dated search result, not a priority proof.
+  optimality of van Doorn's constant; exact q(N) values to N≤247 were already public/reviewed the same day (m2y7b4); see correction above.
+- Superseded by the 2026-12-26 correction above (m2y7b4, N≤247).
 
 ## Result (partial, finite)
 Exact q(N) extended from N=100 to N=150:
